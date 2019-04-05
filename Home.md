@@ -1,1 +1,1 @@
-Welcome to the bubbletalk-locator wiki!
+여기는 bubbletalk-locator 위키의 첫 페이지입니다. 코드로 표현하기에 어려움이 있거나, 문서화가 필요한 내용들을 정리합니다.
